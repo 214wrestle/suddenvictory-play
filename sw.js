@@ -1,7 +1,7 @@
 /* Sudden Victory service worker: the whole game plays offline once it has loaded on a connection.
    Every game file is stored per version (a new version replaces the old set when it installs); the newspaper's
    web fonts are stored the first time they load. Built by tools/make_app.py, which fills in VERSION and FILES. */
-const VERSION = "92bed482640d";
+const VERSION = "8347e7fc4cf5";
 const CACHE = 'sv-' + VERSION, FONTS = 'sv-fonts';
 const FILES = [
 "./",
