@@ -1,7 +1,7 @@
 /* Sudden Victory service worker: the whole game plays offline once it has loaded on a connection.
    Every game file is stored per version (a new version replaces the old set when it installs); the newspaper's
    web fonts are stored the first time they load. Built by tools/make_app.py, which fills in VERSION and FILES. */
-const VERSION = "dd401e5e77aa";
+const VERSION = "62c18019ed2d";
 const CACHE = 'sv-' + VERSION, FONTS = 'sv-fonts';
 const FILES = [
 "./",
@@ -115,10 +115,15 @@ const FILES = [
 "./models/skin/hair_mask.png",
 "./models/skin/skin_brown.webp",
 "./models/skin/skin_dark.webp",
+"./models/skin/skin_dark_f.webp",
 "./models/skin/skin_fair.webp",
+"./models/skin/skin_fair_f.webp",
 "./models/skin/skin_freckle.webp",
+"./models/skin/skin_freckle_f.webp",
 "./models/skin/skin_light.webp",
-"./models/skin/skin_tan.webp"
+"./models/skin/skin_light_f.webp",
+"./models/skin/skin_tan.webp",
+"./models/skin/skin_tan_f.webp"
 ];
 
 self.addEventListener('install', (e) => {
